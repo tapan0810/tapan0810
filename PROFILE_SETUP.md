@@ -5,7 +5,7 @@
 | Workflow | Output | Schedule |
 |---|---|---|
 | Generate Profile Analytics | assets/profile-analytics.svg | Daily |
-| Generate LeetCode Stats | assets/leetcode.svg | Daily |
+| Generate LeetCode Stats | assets/leetcode.svg + README solved count | Every 6 hours |
 | Generate Contribution Snake | assets/github-snake.svg and assets/github-snake-dark.svg | Daily |
 
 All active dashboard visuals are stored in the repository and displayed directly in the profile README. No analytics section is hidden in a dropdown.
@@ -21,7 +21,7 @@ It displays:
 - Public profile followers
 - Primary programming languages represented by repository count
 
-The card is a public repository snapshot, not an IDE coding-time tracker or a byte-level language usage chart. It refreshes daily and can also be run manually.
+The card is a public repository snapshot, not an IDE coding-time tracker or a byte-level language usage chart. It refreshes every 6 hours and can also be run manually.
 
 No third-party GitHub Metrics token is required.
 
