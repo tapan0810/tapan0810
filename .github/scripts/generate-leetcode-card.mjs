@@ -2,6 +2,7 @@ import fs from "node:fs";
 
 const sourcePath = "assets/leetcode-source.svg";
 const outputPath = "assets/leetcode.svg";
+const readmePath = "README.md";
 const source = fs.readFileSync(sourcePath, "utf8");
 
 // lowlighter/metrics provides the source of truth; this script only redesigns its presentation.
@@ -128,4 +129,13 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" v
 </svg>`;
 
 fs.writeFileSync(outputPath, svg);
-console.log(`Generated ${outputPath}: ${totalSolved} solved.`);
+
+const readme = fs.readFileSync(readmePath, "utf8");
+const placeholder = "{{LEETCODE_SOLVED}}";
+if (!readme.includes(placeholder)) {
+  throw new Error(`README is missing the ${placeholder} statistics placeholder.`);
+}
+const updatedReadme = readme.replaceAll(placeholder, number(totalSolved));
+fs.writeFileSync(readmePath, updatedReadme);
+
+console.log(`Generated ${outputPath} and updated ${readmePath}: ${totalSolved} solved.`);
