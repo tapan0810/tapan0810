@@ -2,7 +2,7 @@ name: Generate LeetCode Stats
 
 on:
   schedule:
-    - cron: "40 0 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -20,13 +20,13 @@ concurrency:
 jobs:
   leetcode:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
       - name: Generate raw LeetCode statistics
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3.34
         with:
           token: NOT_NEEDED
           user: tapan0810
@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/leetcode.svg
+          git add assets/leetcode.svg README.md
           if git diff --cached --quiet; then
             echo "LeetCode dashboard is already up to date."
           else

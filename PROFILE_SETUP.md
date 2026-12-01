@@ -5,7 +5,7 @@
 | Workflow | Output | Schedule |
 |---|---|---|
 | Generate Profile Analytics | assets/profile-analytics.svg | Daily |
-| Generate LeetCode Stats | assets/leetcode.svg | Daily |
+| Generate LeetCode Stats | assets/leetcode.svg + README solved count | Every 6 hours |
 | Generate Contribution Snake | assets/github-snake.svg and assets/github-snake-dark.svg | Daily |
 
 All active dashboard visuals are stored in the repository and displayed directly in the profile README. No analytics section is hidden in a dropdown.
@@ -29,6 +29,7 @@ No third-party GitHub Metrics token is required.
 
 - Public profile: https://leetcode.com/u/tapan-ray/
 - The compact card displays solved problem totals by difficulty.
+- The workflow refreshes every 6 hours and also updates both LeetCode solved-count references in the README.
 - Output: assets/leetcode.svg
 - No separate LeetCode API token is required.
 - Workflow: Generate LeetCode Stats.
