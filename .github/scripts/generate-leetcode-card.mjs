@@ -102,7 +102,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" v
   <rect x="27" y="25" width="4" height="39" rx="2" fill="url(#blue)"/>
   <text x="43" y="37" class="eyebrow">LEETCODE / PERFORMANCE</text>
   <text x="43" y="65" class="title">Problem Solving</text>
-  <text x="973" y="39" text-anchor="end" class="tiny">AUTO-UPDATED DAILY</text>
+  <text x="973" y="39" text-anchor="end" class="tiny">AUTO-UPDATED EVERY 6 HOURS</text>
   <g transform="translate(938 59)">
     <circle r="3" fill="#34D399"/>
     <circle r="7" fill="none" stroke="#34D399" stroke-opacity=".35"/>
