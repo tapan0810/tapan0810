@@ -131,11 +131,12 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" v
 fs.writeFileSync(outputPath, svg);
 
 const readme = fs.readFileSync(readmePath, "utf8");
-const placeholder = "{{LEETCODE_SOLVED}}";
-if (!readme.includes(placeholder)) {
-  throw new Error(`README is missing the ${placeholder} statistics placeholder.`);
+const marker = /(\d[\d,]*)<!-- LEETCODE_SOLVED -->/g;
+const markedCounts = [...readme.matchAll(marker)];
+if (markedCounts.length !== 2) {
+  throw new Error("Expected exactly two LEETCODE_SOLVED markers in README; found " + markedCounts.length + ".");
 }
-const updatedReadme = readme.replaceAll(placeholder, number(totalSolved));
+const updatedReadme = readme.replace(marker, number(totalSolved));
 fs.writeFileSync(readmePath, updatedReadme);
 
 console.log(`Generated ${outputPath} and updated ${readmePath}: ${totalSolved} solved.`);
