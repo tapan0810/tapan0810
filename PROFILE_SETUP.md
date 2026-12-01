@@ -21,7 +21,7 @@ It displays:
 - Public profile followers
 - Primary programming languages represented by repository count
 
-The card is a public repository snapshot, not an IDE coding-time tracker or a byte-level language usage chart. It refreshes every 6 hours and can also be run manually.
+The card is a public repository snapshot, not an IDE coding-time tracker or a byte-level language usage chart. It refreshes daily and can also be run manually.
 
 No third-party GitHub Metrics token is required.
 
@@ -29,6 +29,7 @@ No third-party GitHub Metrics token is required.
 
 - Public profile: https://leetcode.com/u/tapan-ray/
 - The compact card displays solved problem totals by difficulty.
+- The workflow refreshes every 6 hours and also updates both LeetCode solved-count references in the README.
 - Output: assets/leetcode.svg
 - No separate LeetCode API token is required.
 - Workflow: Generate LeetCode Stats.
