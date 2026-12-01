@@ -51,7 +51,28 @@ jobs:
           git add assets/leetcode.svg README.md
           if git diff --cached --quiet; then
             echo "LeetCode dashboard is already up to date."
-          else
-            git commit -m "Update LeetCode dashboard"
-            git push
+            exit 0
           fi
+
+          git commit -m "Update LeetCode dashboard"
+
+          # The branch may have advanced while Metrics was fetching data.
+          # Rebase the generated commit onto the latest main before pushing.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort
+              echo "Could not rebase generated dashboard commit onto main."
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            echo "Push attempt $attempt failed; retrying after fetching main."
+            sleep $((attempt * 2))
+          done
+
+          echo "Unable to push dashboard after 3 attempts."
+          exit 1
