@@ -33,7 +33,7 @@ I primarily work with **C#, ASP.NET Core, Angular, SQL Server, and Microsoft Azu
 - 💼 **Currently:** Advanced Analyst at EY
 - 🧩 **Core engineering focus:** .NET, Angular, SQL Server, and Azure
 - 🧠 **Exploring:** Generative AI, RAG, agentic applications, and system design
-- 🏅 **Problem solving:** 531 LeetCode problems · CodeChef 3-Star
+- 🏅 **Problem solving:** LeetCode · CodeChef 3-Star
 
 ## 🧰 Technical Skills
 
@@ -173,7 +173,7 @@ I work on projects across .NET APIs, Angular, system design, data analysis, and 
 - Claude Certified Architect — Professional
 
 ### Problem Solving & Development
-- **531** problems solved on LeetCode
+- Active LeetCode problem solver — see the live dashboard below
 - **LeetCode Knight**
 - **3-Star** on CodeChef
 - Built **50+** development projects
