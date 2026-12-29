@@ -47,11 +47,7 @@ I primarily work with **C#, ASP.NET Core, Angular, SQL Server, and Microsoft Azu
 | Engineering practices | REST APIs, OOP, SOLID, design patterns, testing, debugging, CI/CD |
 | AI & data interests | Generative AI, LLM integration, RAG, agentic workflows, data engineering |
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,react,cpp,python,java,mssql,mysql,redis,azure,docker,kubernetes,git,github,linux,vscode,visualstudio" alt="Technology stack icons"/>
-
-</div>
+<p align="center"><img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,react,cpp,python,java,mssql,mysql,redis,azure,docker,kubernetes,git,github,linux,vscode,visualstudio" alt="Technology stack icons"/></p>
 
 ## 💼 Professional Experience
 
